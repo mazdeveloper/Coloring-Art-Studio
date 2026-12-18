@@ -1,0 +1,176 @@
+<resources>
+    <string name="app_name">Coloring Art Studio</string>
+    <string name="app_subtitle">Tap, Color &amp; Create Magic!</string>
+
+    <!-- Home Screen -->
+    <string name="home_start_coloring">Start Coloring</string>
+    <string name="home_gallery">My Gallery</string>
+    <string name="home_store">Art Packs</string>
+    <string name="home_settings">Settings</string>
+    <string name="home_offline_badge">100% Offline &amp; Kid-Safe</string>
+    <string name="home_mascot_cd">Cute panda artist holding colorful crayons and a rainbow drawing</string>
+    <string name="home_backdrop_cd">Bright rainbow sky background</string>
+    <string name="home_studio_tagline">Creative Coloring Studio</string>
+
+    <!-- Navigation & Common -->
+    <string name="nav_back">Back</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_close">Close</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Categories Screen -->
+    <string name="categories_title">Choose a World</string>
+    <string name="categories_subtitle">Pick a fun theme to start coloring</string>
+    <string name="category_pages_count">%1$d drawings</string>
+    <string name="category_animals">Animals</string>
+    <string name="category_fruits_vegetables">Fruits &amp; Veggies</string>
+    <string name="category_vehicles">Vehicles</string>
+    <string name="category_nature">Nature</string>
+    <string name="category_toys_objects">Toys &amp; Objects</string>
+    <string name="pages_free_badge">FREE</string>
+    <string name="pages_tap_to_color">Tap to Color</string>
+    <string name="pages_tap_to_continue">Continue</string>
+    <string name="status_not_started">New</string>
+    <string name="status_in_progress">In Progress</string>
+    <string name="status_completed">Completed</string>
+
+    <!-- Coloring Workspace -->
+    <string name="tool_fill">Fill</string>
+    <string name="tool_draw">Brush</string>
+    <string name="tool_eraser">Eraser</string>
+    <string name="tool_undo">Undo</string>
+    <string name="tool_redo">Redo</string>
+    <string name="tool_save">Save</string>
+    <string name="tool_export">Export</string>
+    <string name="tool_clear">Clear</string>
+    <string name="tool_palette">Colors</string>
+    <string name="tool_brush_size">Size</string>
+    <string name="brush_small">S</string>
+    <string name="brush_medium">M</string>
+    <string name="brush_large">L</string>
+    <string name="brush_xlarge">XL</string>
+    <string name="custom_color_title">Pick Any Color</string>
+    <string name="clear_dialog_title">Start Fresh?</string>
+    <string name="clear_dialog_message">This will clear your colors and strokes on this page. You can still Undo right after!</string>
+    <string name="clear_dialog_confirm">Clear Page</string>
+    <string name="save_success">Saved to My Gallery!</string>
+    <string name="save_error">Could not save drawing. Please try again.</string>
+    <string name="export_success">Saved PNG to your device Photos!</string>
+    <string name="export_error">Could not export PNG to Photos.</string>
+    <string name="export_permission_needed">Storage permission is needed on older Android versions to export to Photos.</string>
+    <string name="loading_page">Preparing your coloring page…</string>
+
+    <!-- Gallery Screen -->
+    <string name="gallery_title">My Art Gallery</string>
+    <string name="gallery_empty_title">Your Gallery is Waiting!</string>
+    <string name="gallery_empty_subtitle">Color any picture and your artwork will be saved here automatically!</string>
+    <string name="gallery_empty_cta">Pick a Drawing</string>
+    <string name="gallery_edit">Continue Coloring</string>
+    <string name="gallery_export">Export PNG</string>
+    <string name="gallery_share">Share</string>
+    <string name="gallery_delete">Delete</string>
+    <string name="gallery_delete_title">Delete Drawing?</string>
+    <string name="gallery_delete_message">Are you sure you want to remove this artwork from your gallery?</string>
+    <string name="gallery_share_chooser">Share Artwork</string>
+
+    <!-- Store, Purchase Details & Parental Gate -->
+    <string name="store_title">Coloring Art Studio Packs</string>
+    <string name="store_banner_title">20 Free Coloring Pages Included!</string>
+    <string name="store_banner_subtitle">All starter worlds work 100%% offline with zero ads and no subscriptions.</string>
+    <string name="store_pack_starter">Starter World Pack (20 Pages)</string>
+    <string name="store_pack_starter_desc">Animals, Fruits &amp; Veggies, Vehicles, Nature, and Toys &amp; Objects.</string>
+    <string name="store_pack_installed">Installed &amp; Free</string>
+    <string name="store_pack_purchased">Purchased &amp; Unlocked</string>
+    <string name="store_pack_space">Space Adventure Pack</string>
+    <string name="store_pack_space_desc">Rockets, friendly aliens, planets, and astronauts for offline coloring.</string>
+    <string name="store_pack_dinosaurs">Happy Dinosaurs Pack</string>
+    <string name="store_pack_dinosaurs_desc">Cute T-Rex, Stegosaurus, volcano, and prehistoric jungle pages.</string>
+    <string name="store_pack_ocean">Ocean Friends Pack</string>
+    <string name="store_pack_ocean_desc">Smiling whales, dolphins, sea turtles, and coral reefs.</string>
+    <string name="store_pack_pages_label">%1$d coloring pages</string>
+    <string name="store_pack_view_details">Unlock Pack</string>
+    <string name="store_coming_soon">Parents Only</string>
+    <string name="store_restore_purchases">Restore Purchases</string>
+    <string name="store_restore_success">Restored %1$d purchased pack(s) from Google Play.</string>
+    <string name="store_restore_none">No previous purchases found on this Google Play account.</string>
+    <string name="store_restore_error">Could not reach Google Play to restore purchases.</string>
+
+    <string name="purchase_details_title">Pack Purchase Details</string>
+    <string name="purchase_details_price_label">Google Play Price</string>
+    <string name="purchase_details_price_unavailable">Play Store price unavailable offline</string>
+    <string name="purchase_details_one_time">One-time purchase • No subscription • Processed securely by Google Play Billing</string>
+    <string name="purchase_action_buy">Purchase via Google Play</string>
+    <string name="purchase_action_owned">Already Purchased</string>
+    <string name="purchase_status_launching">Opening Google Play checkout…</string>
+    <string name="purchase_status_pending">Purchase pending approval in Google Play. Pack unlocks when payment completes.</string>
+    <string name="purchase_status_success">Purchase verified! This pack is now unlocked.</string>
+    <string name="purchase_status_cancelled">Purchase cancelled. No charge was made.</string>
+    <string name="purchase_status_error">Google Play Billing is currently unavailable (%1$s).</string>
+
+    <string name="parent_gate_title">Parents Only</string>
+    <string name="parent_gate_subtitle">Please ask a parent or guardian to continue.</string>
+    <string name="parent_gate_question">What is %1$d × %2$d = ?</string>
+    <string name="parent_gate_hint">Enter answer</string>
+    <string name="parent_gate_continue">Continue</string>
+    <string name="parent_gate_cancel">Go Back</string>
+    <string name="parent_gate_error">Not quite — please ask a parent or guardian to try again!</string>
+
+    <!-- Settings & Parental Section -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_language_arabic">العربية (Arabic)</string>
+    <string name="settings_sound_effects">Sound Effects</string>
+    <string name="settings_sound_effects_desc">Play gentle pops and chimes when tapping colors</string>
+    <string name="settings_music">Background Music</string>
+    <string name="settings_music_desc">Play cheerful lullaby melody while coloring</string>
+    <string name="settings_music_volume">Music Volume</string>
+
+    <string name="settings_parental_section">Parental Controls</string>
+    <string name="settings_parental_badge">Parent Gate Protected</string>
+    <string name="settings_purchased_content">Purchased Content</string>
+    <string name="settings_purchased_starter_only">Starter World Pack (20 Free Pages) active</string>
+    <string name="settings_purchased_count">Starter Pack + %1$d Expansion Pack(s) unlocked</string>
+    <string name="settings_restore_purchases_desc">Verify &amp; restore Google Play purchases (Parents Only)</string>
+    <string name="settings_open_store_packs">Art Packs &amp; Store</string>
+    <string name="settings_open_store_packs_desc">Browse or unlock expansion packs (Parents Only)</string>
+
+    <string name="settings_privacy_policy">Privacy Policy</string>
+    <string name="settings_privacy_summary">Child-safe offline app: zero ads, zero tracking, zero data collection.</string>
+    <string name="settings_terms">Terms &amp; Conditions</string>
+    <string name="settings_terms_summary">App usage, local artwork ownership, and Google Play purchases.</string>
+    <string name="settings_about">About Coloring Art Studio</string>
+    <string name="settings_about_summary">Version %1$s • Designed for kids ages 2–10 • Works 100%% offline</string>
+
+    <string name="privacy_policy_title">Child Privacy Policy</string>
+    <string name="privacy_policy_body">Coloring Art Studio is designed for children ages 2 to 10.\n\n• No Accounts or Personal Data: We never collect names, emails, phone numbers, dates of birth, or personal details.\n• 100%% Offline Artwork: All coloring pages and saved drawings stay strictly on your device.\n• Zero Ads &amp; Zero Tracking: No third-party ad networks, analytics trackers, or location tracking.\n• Parental Gate: Store packs, restore actions, and purchases are protected behind a multiplication check for parents.</string>
+
+    <string name="terms_title">Terms &amp; Conditions</string>
+    <string name="terms_body">Welcome to Coloring Art Studio.\n\n• Personal Artwork: All drawings you create and export remain stored locally on your device.\n• Purchases: Optional expansion packs are one-time non-consumable items processed exclusively by Google Play Billing.\n• Parental Supervision: Purchases require solving the Parents Only verification check and confirming through Google Play.\n• Restore Purchases: Previously bought packs can be restored on the same Google Play account via Parental Controls.</string>
+
+    <string name="about_title">About Coloring Art Studio</string>
+    <string name="about_body">Coloring Art Studio is a joyful 2D coloring and drawing studio built for young artists ages 2–10.\n\nFeatures:\n• 20 original high-resolution coloring pages across 5 worlds\n• Smart Flood Fill that keeps black outlines crisp\n• Smooth freehand brush and eraser tools\n• Automatic background saving and local Art Gallery\n• Parent-gated Google Play Billing support\n• Full English and Arabic (RTL) support</string>
+
+    <!-- Coloring Pages Names (20) -->
+    <string name="page_butterfly">Butterfly</string>
+    <string name="page_elephant">Elephant</string>
+    <string name="page_cat">Cat</string>
+    <string name="page_lion">Lion</string>
+    <string name="page_rabbit">Rabbit</string>
+    <string name="page_apple">Apple</string>
+    <string name="page_banana">Banana</string>
+    <string name="page_strawberry">Strawberry</string>
+    <string name="page_carrot">Carrot</string>
+    <string name="page_car">Car</string>
+    <string name="page_airplane">Airplane</string>
+    <string name="page_train">Train</string>
+    <string name="page_fire_truck">Fire Truck</string>
+    <string name="page_flower">Flower</string>
+    <string name="page_tree">Tree</string>
+    <string name="page_sun">Sun</string>
+    <string name="page_rainbow_clouds">Rainbow &amp; Clouds</string>
+    <string name="page_teddy_bear">Teddy Bear</string>
+    <string name="page_ball">Ball</string>
+    <string name="page_toy_house">Toy House</string>
+</resources>

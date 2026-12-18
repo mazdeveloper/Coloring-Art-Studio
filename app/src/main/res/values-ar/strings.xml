@@ -1,0 +1,176 @@
+<resources>
+    <string name="app_name">استوديو فن التلوين</string>
+    <string name="app_subtitle">المس ولوّن واصنع السحر!</string>
+
+    <!-- Home Screen -->
+    <string name="home_start_coloring">ابدأ التلوين</string>
+    <string name="home_gallery">معرضي</string>
+    <string name="home_store">حزم الرسومات</string>
+    <string name="home_settings">الإعدادات</string>
+    <string name="home_offline_badge">يعمل بدون إنترنت وآمن للأطفال</string>
+    <string name="home_mascot_cd">شخصية الباندا اللطيفة مع أقلام التلوين ورسمة قوس قزح</string>
+    <string name="home_backdrop_cd">خلفية سماء مشرقة مع قوس قزح</string>
+    <string name="home_studio_tagline">استوديو التلوين الإبداعي</string>
+
+    <!-- Navigation & Common -->
+    <string name="nav_back">رجوع</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_confirm">تأكيد</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_ok">حسناً</string>
+
+    <!-- Categories Screen -->
+    <string name="categories_title">اختر عالماً</string>
+    <string name="categories_subtitle">اختر قسماً ممتعاً لتبدأ التلوين</string>
+    <string name="category_pages_count">%1$d رسومات</string>
+    <string name="category_animals">الحيوانات</string>
+    <string name="category_fruits_vegetables">الفواكه والخضروات</string>
+    <string name="category_vehicles">المركبات</string>
+    <string name="category_nature">الطبيعة</string>
+    <string name="category_toys_objects">الألعاب والأشياء</string>
+    <string name="pages_free_badge">مجاني</string>
+    <string name="pages_tap_to_color">اضغط للتلوين</string>
+    <string name="pages_tap_to_continue">متابعة</string>
+    <string name="status_not_started">جديدة</string>
+    <string name="status_in_progress">قيد التلوين</string>
+    <string name="status_completed">مكتملة</string>
+
+    <!-- Coloring Workspace -->
+    <string name="tool_fill">تعبئة</string>
+    <string name="tool_draw">فرشاة</string>
+    <string name="tool_eraser">ممحاة</string>
+    <string name="tool_undo">تراجع</string>
+    <string name="tool_redo">إعادة</string>
+    <string name="tool_save">حفظ</string>
+    <string name="tool_export">تصدير</string>
+    <string name="tool_clear">مسح</string>
+    <string name="tool_palette">الألوان</string>
+    <string name="tool_brush_size">الحجم</string>
+    <string name="brush_small">ص</string>
+    <string name="brush_medium">م</string>
+    <string name="brush_large">ك</string>
+    <string name="brush_xlarge">ك+</string>
+    <string name="custom_color_title">اختر أي لون</string>
+    <string name="clear_dialog_title">البدء من جديد؟</string>
+    <string name="clear_dialog_message">سيؤدي هذا إلى مسح الألوان والخطوط في هذه الصفحة. يمكنك دائماً التراجع فوراً!</string>
+    <string name="clear_dialog_confirm">مسح الصفحة</string>
+    <string name="save_success">تم الحفظ في معرضي!</string>
+    <string name="save_error">تعذر حفظ الرسمة. حاول مرة أخرى.</string>
+    <string name="export_success">تم حفظ الصورة PNG في صور الجهاز!</string>
+    <string name="export_error">تعذر تصدير الصورة إلى المعرض.</string>
+    <string name="export_permission_needed">مطلوب إذن التخزين في إصدارات أندرويد القديمة للتصدير.</string>
+    <string name="loading_page">جاري تجهيز صفحة التلوين…</string>
+
+    <!-- Gallery Screen -->
+    <string name="gallery_title">معرض أعمالي</string>
+    <string name="gallery_empty_title">معرضك بانتظار إبداعك!</string>
+    <string name="gallery_empty_subtitle">لوّن أي صورة وسيتم حفظ أعمالك الفنية هنا تلقائياً!</string>
+    <string name="gallery_empty_cta">اختر رسمة</string>
+    <string name="gallery_edit">متابعة التلوين</string>
+    <string name="gallery_export">تصدير PNG</string>
+    <string name="gallery_share">مشاركة</string>
+    <string name="gallery_delete">حذف</string>
+    <string name="gallery_delete_title">حذف الرسمة؟</string>
+    <string name="gallery_delete_message">هل أنت متأكد أنك تريد إزالة هذا العمل الفني من معرضك؟</string>
+    <string name="gallery_share_chooser">مشاركة العمل الفني</string>
+
+    <!-- Store, Purchase Details & Parental Gate -->
+    <string name="store_title">حزم استوديو فن التلوين</string>
+    <string name="store_banner_title">٢٠ صفحة تلوين مجانية مشمولة!</string>
+    <string name="store_banner_subtitle">جميع العوالم الأولية تعمل ١٠٠%% بدون إنترنت وبدون إعلانات أو اشتراكات.</string>
+    <string name="store_pack_starter">حزمة البداية (٢٠ صفحة)</string>
+    <string name="store_pack_starter_desc">الحيوانات، الفواكه والخضروات، المركبات، الطبيعة، والألعاب.</string>
+    <string name="store_pack_installed">مثبتة ومجانية</string>
+    <string name="store_pack_purchased">تم الشراء ومفتوحة</string>
+    <string name="store_pack_space">حزمة مغامرة الفضاء</string>
+    <string name="store_pack_space_desc">صواريخ وكائنات فضائية لطيفة وكواكب للتلوين بدون إنترنت.</string>
+    <string name="store_pack_dinosaurs">حزمة الديناصورات المرحة</string>
+    <string name="store_pack_dinosaurs_desc">ديناصورات لطيفة وغابات ما قبل التاريخ للتلوين.</string>
+    <string name="store_pack_ocean">حزمة أصدقاء المحيط</string>
+    <string name="store_pack_ocean_desc">حيتان مبتسمة ودلافين وسلاحف بحرية وشعاب مرجانية.</string>
+    <string name="store_pack_pages_label">%1$d صفحة تلوين</string>
+    <string name="store_pack_view_details">فتح الحزمة</string>
+    <string name="store_coming_soon">للوالدين فقط</string>
+    <string name="store_restore_purchases">استعادة المشتريات</string>
+    <string name="store_restore_success">تمت استعادة %1$d حزمة مشتراة من Google Play.</string>
+    <string name="store_restore_none">لم يتم العثور على مشتريات سابقة في حساب Google Play هذا.</string>
+    <string name="store_restore_error">تعذر الاتصال بـ Google Play لاستعادة المشتريات.</string>
+
+    <string name="purchase_details_title">تفاصيل شراء الحزمة</string>
+    <string name="purchase_details_price_label">السعر عبر Google Play</string>
+    <string name="purchase_details_price_unavailable">السعر المباشر غير متاح بدون اتصال Google Play</string>
+    <string name="purchase_details_one_time">شراء لمرة واحدة • بدون اشتراك • تتم المعالجة بأمان عبر Google Play Billing</string>
+    <string name="purchase_action_buy">الشراء عبر Google Play</string>
+    <string name="purchase_action_owned">تم الشراء بالفعل</string>
+    <string name="purchase_status_launching">جاري فتح نافذة الدفع في Google Play…</string>
+    <string name="purchase_status_pending">الشراء قيد الانتظار في Google Play. سيتم فتح الحزمة فور إتمام العملية.</string>
+    <string name="purchase_status_success">تم التحقق من الشراء! تم فتح حزمة التلوين بنجاح.</string>
+    <string name="purchase_status_cancelled">تم إلغاء الشراء. لم يتم خصم أي مبلغ.</string>
+    <string name="purchase_status_error">خدمة الدفع في Google Play غير متاحة حالياً (%1$s).</string>
+
+    <string name="parent_gate_title">للوالدين فقط</string>
+    <string name="parent_gate_subtitle">يرجى طلب المساعدة من أحد الوالدين أو ولي الأمر للمتابعة.</string>
+    <string name="parent_gate_question">كم ناتج %1$d × %2$d = ؟</string>
+    <string name="parent_gate_hint">أدخل الإجابة</string>
+    <string name="parent_gate_continue">متابعة</string>
+    <string name="parent_gate_cancel">رجوع</string>
+    <string name="parent_gate_error">إجابة غير صحيحة — يرجى الاستعانة بأحد الوالدين!</string>
+
+    <!-- Settings & Parental Section -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_language">اللغة</string>
+    <string name="settings_language_english">English (الإنجليزية)</string>
+    <string name="settings_language_arabic">العربية</string>
+    <string name="settings_sound_effects">المؤثرات الصوتية</string>
+    <string name="settings_sound_effects_desc">تشغيل أصوات لطيفة عند اختيار الألوان والتلوين</string>
+    <string name="settings_music">موسيقى الخلفية</string>
+    <string name="settings_music_desc">تشغيل لحن هادئ ومبهج أثناء التلوين</string>
+    <string name="settings_music_volume">مستوى صوت الموسيقى</string>
+
+    <string name="settings_parental_section">إعدادات الوالدين</string>
+    <string name="settings_parental_badge">محمي ببوابة الوالدين</string>
+    <string name="settings_purchased_content">المحتوى المشترى</string>
+    <string name="settings_purchased_starter_only">حزمة البداية المجانية (٢٠ صفحة) مفعّلة</string>
+    <string name="settings_purchased_count">حزمة البداية + %1$d حزمة إضافية مفتوحة</string>
+    <string name="settings_restore_purchases_desc">التحقق من المشتريات واستعادتها عبر Google Play (للوالدين فقط)</string>
+    <string name="settings_open_store_packs">حزم الرسومات والمتجر</string>
+    <string name="settings_open_store_packs_desc">استعراض وفتح الحزم الإضافية (للوالدين فقط)</string>
+
+    <string name="settings_privacy_policy">سياسة الخصوصية</string>
+    <string name="settings_privacy_summary">تطبيق آمن للأطفال بدون إنترنت: لا إعلانات، لا تتبع، ولا جمع بيانات.</string>
+    <string name="settings_terms">الشروط والأحكام</string>
+    <string name="settings_terms_summary">شروط الاستخدام، حفظ الرسومات محلياً، ومشتريات Google Play.</string>
+    <string name="settings_about">حول استوديو فن التلوين</string>
+    <string name="settings_about_summary">الإصدار %1$s • مصمم للأطفال ٢–١٠ سنوات • يعمل بدون إنترنت</string>
+
+    <string name="privacy_policy_title">سياسة خصوصية الأطفال</string>
+    <string name="privacy_policy_body">تم تصميم تطبيق استوديو فن التلوين للأطفال من عمر ٢ إلى ١٠ سنوات.\n\n• بدون حسابات أو بيانات شخصية: لا نطلب أسماء أو بريد إلكتروني أو أرقام هواتف أو تاريخ ميلاد.\n• يعمل بدون إنترنت ١٠٠%%: تبقى جميع صفحات التلوين والرسومات المحفوظة على جهازك فقط.\n• بدون إعلانات أو تتبع: لا توجد شبكات إعلانية أو أدوات تتبع أو تحديد موقع.\n• بوابة الوالدين: جميع الحزم المستقبلية والمشتريات واستعادتها محمية بمسألة ضرب للوالدين.</string>
+
+    <string name="terms_title">الشروط والأحكام</string>
+    <string name="terms_body">مرحباً بكم في استوديو فن التلوين.\n\n• الأعمال الفنية الشخصية: تبقى جميع الرسومات التي تنشئها وتصدرها محفوظة محلياً على جهازك.\n• المشتريات: حزم التوسيع الاختيارية هي عناصر غير استهلاكية لمرة واحدة وتتم معالجتها حصرياً عبر Google Play Billing.\n• إشراف الوالدين: تتطلب أي عملية شراء حل سؤال التحقق للوالدين والتأكيد عبر Google Play.\n• استعادة المشتريات: يمكن استعادة الحزم المشتراة سابقاً على نفس حساب Google Play من إعدادات الوالدين.</string>
+
+    <string name="about_title">حول استوديو فن التلوين</string>
+    <string name="about_body">استوديو فن التلوين هو استوديو رسم وتلوين ثنائي الأبعاد مصمم للفنانين الصغار من عمر ٢ إلى ١٠ سنوات.\n\nالمميزات:\n• ٢٠ صفحة تلوين أصلية عالية الدقة في ٥ عوالم\n• أداة تعبئة ذكية تحافظ على وضوح الخطوط السوداء\n• أدوات رسم حر وممحاة سلسة\n• حفظ تلقائي بالخلفية ومعرض أعمال محلي\n• حماية المشتريات ببوابة الوالدين ودعم Google Play Billing\n• دعم كامل للغتين العربية والإنجليزية</string>
+
+    <!-- Coloring Pages Names (20) -->
+    <string name="page_butterfly">فراشة</string>
+    <string name="page_elephant">فيل</string>
+    <string name="page_cat">قطة</string>
+    <string name="page_lion">أسد</string>
+    <string name="page_rabbit">أرنب</string>
+    <string name="page_apple">تفاحة</string>
+    <string name="page_banana">موزة</string>
+    <string name="page_strawberry">فراولة</string>
+    <string name="page_carrot">جزرة</string>
+    <string name="page_car">سيارة</string>
+    <string name="page_airplane">طائرة</string>
+    <string name="page_train">قطار</string>
+    <string name="page_fire_truck">سيارة إطفاء</string>
+    <string name="page_flower">زهرة</string>
+    <string name="page_tree">شجرة</string>
+    <string name="page_sun">شمس</string>
+    <string name="page_rainbow_clouds">قوس قزح وغيوم</string>
+    <string name="page_teddy_bear">دب لعبة</string>
+    <string name="page_ball">كرة</string>
+    <string name="page_toy_house">بيت ألعاب</string>
+</resources>

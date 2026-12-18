@@ -1,0 +1,6 @@
+{
+  "name": "Coloring Art Studio",
+  "description": "Coloring Art Studio is a bright, offline-first children's 2D coloring book and free-drawing studio in English and Arabic with flood fill, layered line art, automatic saving, local gallery, and PNG export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
