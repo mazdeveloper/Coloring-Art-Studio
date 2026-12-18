@@ -28,6 +28,10 @@
     <string name="category_vehicles">المركبات</string>
     <string name="category_nature">الطبيعة</string>
     <string name="category_toys_objects">الألعاب والأشياء</string>
+    <string name="category_whiteboard">السبورة البيضاء</string>
+    <string name="whiteboard_title">السبورة البيضاء</string>
+    <string name="whiteboard_desc">ارسم كل ما تتخيله!</string>
+    <string name="whiteboard_badge">رسم حر</string>
     <string name="pages_free_badge">مجاني</string>
     <string name="pages_tap_to_color">اضغط للتلوين</string>
     <string name="pages_tap_to_continue">متابعة</string>
@@ -37,6 +41,7 @@
 
     <!-- Coloring Workspace -->
     <string name="tool_fill">تعبئة</string>
+    <string name="tool_pencil">قلم رصاص</string>
     <string name="tool_draw">فرشاة</string>
     <string name="tool_eraser">ممحاة</string>
     <string name="tool_undo">تراجع</string>
@@ -54,6 +59,10 @@
     <string name="clear_dialog_title">البدء من جديد؟</string>
     <string name="clear_dialog_message">سيؤدي هذا إلى مسح الألوان والخطوط في هذه الصفحة. يمكنك دائماً التراجع فوراً!</string>
     <string name="clear_dialog_confirm">مسح الصفحة</string>
+    <string name="tool_new_drawing">جديدة</string>
+    <string name="new_drawing_dialog_title">بدء رسمة جديدة؟</string>
+    <string name="new_drawing_dialog_message">سيتم الاحتفاظ برسمتك الحالية في معرض أعمالي، وستبدأ بسبورة بيضاء جديدة.</string>
+    <string name="new_drawing_dialog_confirm">رسمة جديدة</string>
     <string name="save_success">تم الحفظ في معرضي!</string>
     <string name="save_error">تعذر حفظ الرسمة. حاول مرة أخرى.</string>
     <string name="export_success">تم حفظ الصورة PNG في صور الجهاز!</string>

@@ -28,6 +28,10 @@
     <string name="category_vehicles">Vehicles</string>
     <string name="category_nature">Nature</string>
     <string name="category_toys_objects">Toys &amp; Objects</string>
+    <string name="category_whiteboard">Whiteboard</string>
+    <string name="whiteboard_title">Whiteboard</string>
+    <string name="whiteboard_desc">Draw anything you imagine!</string>
+    <string name="whiteboard_badge">Free Draw</string>
     <string name="pages_free_badge">FREE</string>
     <string name="pages_tap_to_color">Tap to Color</string>
     <string name="pages_tap_to_continue">Continue</string>
@@ -37,6 +41,7 @@
 
     <!-- Coloring Workspace -->
     <string name="tool_fill">Fill</string>
+    <string name="tool_pencil">Pencil</string>
     <string name="tool_draw">Brush</string>
     <string name="tool_eraser">Eraser</string>
     <string name="tool_undo">Undo</string>
@@ -54,6 +59,10 @@
     <string name="clear_dialog_title">Start Fresh?</string>
     <string name="clear_dialog_message">This will clear your colors and strokes on this page. You can still Undo right after!</string>
     <string name="clear_dialog_confirm">Clear Page</string>
+    <string name="tool_new_drawing">New</string>
+    <string name="new_drawing_dialog_title">Start a New Drawing?</string>
+    <string name="new_drawing_dialog_message">Your current artwork will stay saved in My Gallery, and you\'ll start with a fresh blank whiteboard.</string>
+    <string name="new_drawing_dialog_confirm">New Drawing</string>
     <string name="save_success">Saved to My Gallery!</string>
     <string name="save_error">Could not save drawing. Please try again.</string>
     <string name="export_success">Saved PNG to your device Photos!</string>
