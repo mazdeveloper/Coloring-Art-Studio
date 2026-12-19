@@ -9,15 +9,15 @@ plugins {
 }
 
 android {
-  namespace = "com.mazstudio.coloringartstudio"
+  namespace = "com.aistudio.mazcoloringworld.kxmpzq"
   compileSdk { version = release(37) { minorApiLevel = 0 } }
 
   defaultConfig {
-    applicationId = "com.mazstudio.coloringartstudio"
+    applicationId = "com.aistudio.mazcoloringworld.kxmpzq"
     minSdk = 24
     targetSdk = 37
-    versionCode = 1
-    versionName = "1.0"
+    versionCode = 3
+    versionName = "1.0.0.3"
 
     testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
   }

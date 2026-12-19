@@ -29,10 +29,13 @@
     <string name="category_nature">الطبيعة</string>
     <string name="category_toys_objects">الألعاب والأشياء</string>
     <string name="category_whiteboard">السبورة البيضاء</string>
+    <string name="category_space_adventure">مغامرة الفضاء</string>
     <string name="whiteboard_title">السبورة البيضاء</string>
     <string name="whiteboard_desc">ارسم كل ما تتخيله!</string>
     <string name="whiteboard_badge">رسم حر</string>
     <string name="pages_free_badge">مجاني</string>
+    <string name="pages_locked_badge">مغلق</string>
+    <string name="pages_pack_locked_banner">افتح حزمة مغامرة الفضاء لتلوين جميع الصفحات المميزة الـ ٢٠!</string>
     <string name="pages_tap_to_color">اضغط للتلوين</string>
     <string name="pages_tap_to_continue">متابعة</string>
     <string name="status_not_started">جديدة</string>
@@ -91,13 +94,16 @@
     <string name="store_pack_starter_desc">الحيوانات، الفواكه والخضروات، المركبات، الطبيعة، والألعاب.</string>
     <string name="store_pack_installed">مثبتة ومجانية</string>
     <string name="store_pack_purchased">تم الشراء ومفتوحة</string>
+    <string name="store_pack_unlocked">مفتوحة</string>
+    <string name="store_pack_open">افتح الحزمة</string>
     <string name="store_pack_space">حزمة مغامرة الفضاء</string>
-    <string name="store_pack_space_desc">صواريخ وكائنات فضائية لطيفة وكواكب للتلوين بدون إنترنت.</string>
+    <string name="store_pack_space_desc">استكشف الكون مع ٢٠ مغامرة فضائية رائعة! لوّن الصواريخ ورواد الفضاء والكائنات الفضائية اللطيفة والكواكب والمزيد.</string>
     <string name="store_pack_dinosaurs">حزمة الديناصورات المرحة</string>
     <string name="store_pack_dinosaurs_desc">ديناصورات لطيفة وغابات ما قبل التاريخ للتلوين.</string>
     <string name="store_pack_ocean">حزمة أصدقاء المحيط</string>
     <string name="store_pack_ocean_desc">حيتان مبتسمة ودلافين وسلاحف بحرية وشعاب مرجانية.</string>
     <string name="store_pack_pages_label">%1$d صفحة تلوين</string>
+    <string name="store_pack_premium_pages_label">%1$d صفحة تلوين مميزة</string>
     <string name="store_pack_view_details">فتح الحزمة</string>
     <string name="store_coming_soon">للوالدين فقط</string>
     <string name="store_restore_purchases">استعادة المشتريات</string>
@@ -182,4 +188,26 @@
     <string name="page_teddy_bear">دب لعبة</string>
     <string name="page_ball">كرة</string>
     <string name="page_toy_house">بيت ألعاب</string>
+
+    <!-- Space Adventure Pack Pages (20) -->
+    <string name="page_space_rocket">صاروخ فضاء لطيف</string>
+    <string name="page_astronaut">رائد فضاء ودود</string>
+    <string name="page_cute_alien">كائن فضائي لطيف</string>
+    <string name="page_saturn">كوكب زحل بحلقاته</string>
+    <string name="page_earth_and_moon">الأرض والقمر</string>
+    <string name="page_space_station">محطة الفضاء</string>
+    <string name="page_space_rover">مركبة استكشاف الفضاء</string>
+    <string name="page_satellite">قمر صناعي في المدار</string>
+    <string name="page_moon_landing">الهبوط على القمر</string>
+    <string name="page_alien_family">عائلة الكائنات الفضائية</string>
+    <string name="page_galaxy">المجرة والنجوم</string>
+    <string name="page_comet">مذنب مبتسم</string>
+    <string name="page_spaceship">مركبة فضائية ودودة</string>
+    <string name="page_space_robot">روبوت فضاء لطيف</string>
+    <string name="page_astronaut_on_moon">رائد فضاء يمشي على القمر</string>
+    <string name="page_rocket_launch">انطلاق الصاروخ إلى الفضاء</string>
+    <string name="page_ringed_planet">كوكب خيالي بحلقات</string>
+    <string name="page_space_laboratory">مختبر الفضاء</string>
+    <string name="page_alien_meeting">لقاء الكائنات الفضائية</string>
+    <string name="page_space_adventure_scene">مشهد مغامرة الفضاء</string>
 </resources>

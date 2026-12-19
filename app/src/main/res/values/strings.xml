@@ -29,10 +29,13 @@
     <string name="category_nature">Nature</string>
     <string name="category_toys_objects">Toys &amp; Objects</string>
     <string name="category_whiteboard">Whiteboard</string>
+    <string name="category_space_adventure">Space Adventure</string>
     <string name="whiteboard_title">Whiteboard</string>
     <string name="whiteboard_desc">Draw anything you imagine!</string>
     <string name="whiteboard_badge">Free Draw</string>
     <string name="pages_free_badge">FREE</string>
+    <string name="pages_locked_badge">Locked</string>
+    <string name="pages_pack_locked_banner">Unlock the Space Adventure Pack to color all 20 premium pages!</string>
     <string name="pages_tap_to_color">Tap to Color</string>
     <string name="pages_tap_to_continue">Continue</string>
     <string name="status_not_started">New</string>
@@ -91,13 +94,16 @@
     <string name="store_pack_starter_desc">Animals, Fruits &amp; Veggies, Vehicles, Nature, and Toys &amp; Objects.</string>
     <string name="store_pack_installed">Installed &amp; Free</string>
     <string name="store_pack_purchased">Purchased &amp; Unlocked</string>
+    <string name="store_pack_unlocked">Unlocked</string>
+    <string name="store_pack_open">Open Pack</string>
     <string name="store_pack_space">Space Adventure Pack</string>
-    <string name="store_pack_space_desc">Rockets, friendly aliens, planets, and astronauts for offline coloring.</string>
+    <string name="store_pack_space_desc">Explore the universe with 20 amazing space adventures! Color rockets, astronauts, friendly aliens, planets, and much more.</string>
     <string name="store_pack_dinosaurs">Happy Dinosaurs Pack</string>
     <string name="store_pack_dinosaurs_desc">Cute T-Rex, Stegosaurus, volcano, and prehistoric jungle pages.</string>
     <string name="store_pack_ocean">Ocean Friends Pack</string>
     <string name="store_pack_ocean_desc">Smiling whales, dolphins, sea turtles, and coral reefs.</string>
     <string name="store_pack_pages_label">%1$d coloring pages</string>
+    <string name="store_pack_premium_pages_label">%1$d Premium Coloring Pages</string>
     <string name="store_pack_view_details">Unlock Pack</string>
     <string name="store_coming_soon">Parents Only</string>
     <string name="store_restore_purchases">Restore Purchases</string>
@@ -182,4 +188,26 @@
     <string name="page_teddy_bear">Teddy Bear</string>
     <string name="page_ball">Ball</string>
     <string name="page_toy_house">Toy House</string>
+
+    <!-- Space Adventure Pack Pages (20) -->
+    <string name="page_space_rocket">Cute Space Rocket</string>
+    <string name="page_astronaut">Friendly Astronaut</string>
+    <string name="page_cute_alien">Cute Alien</string>
+    <string name="page_saturn">Saturn with Rings</string>
+    <string name="page_earth_and_moon">Earth and Moon</string>
+    <string name="page_space_station">Space Station</string>
+    <string name="page_space_rover">Space Rover</string>
+    <string name="page_satellite">Satellite in Orbit</string>
+    <string name="page_moon_landing">Moon Landing</string>
+    <string name="page_alien_family">Alien Family</string>
+    <string name="page_galaxy">Galaxy and Stars</string>
+    <string name="page_comet">Smiling Comet</string>
+    <string name="page_spaceship">Friendly Spaceship</string>
+    <string name="page_space_robot">Cute Space Robot</string>
+    <string name="page_astronaut_on_moon">Astronaut on the Moon</string>
+    <string name="page_rocket_launch">Rocket Launch</string>
+    <string name="page_ringed_planet">Ringed Planet</string>
+    <string name="page_space_laboratory">Space Laboratory</string>
+    <string name="page_alien_meeting">Meeting Friendly Aliens</string>
+    <string name="page_space_adventure_scene">Space Adventure Scene</string>
 </resources>

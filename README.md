@@ -31,7 +31,7 @@
 ## Project Architecture
 
 ```text
-app/src/main/java/com/mazstudio/coloringartstudio/
+app/src/main/java/com/aistudio/mazcoloringworld/kxmpzq/
 ├── MainActivity.kt
 ├── MazColoringApp.kt
 ├── coloring/
@@ -93,7 +93,7 @@ Output: `app/build/outputs/apk/debug/app-debug.apk`
 
 ### Build Release APK & App Bundle (`.aab`)
 Before publishing to Google Play:
-1. Keep the `applicationId` (`com.mazstudio.coloringartstudio`) consistent when shipping updates to your Google Play listing.
+1. Keep the `applicationId` (`com.aistudio.mazcoloringworld.kxmpzq`) consistent when shipping updates to your Google Play listing.
 2. Supply upload keystore credentials via environment variables:
    ```bash
    export KEYSTORE_PATH=/path/to/my-upload-key.jks
